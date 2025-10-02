@@ -1,0 +1,398 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    font-family: "kanit";
+    scroll-behavior: smooth;
+}
+
+.header{
+    height: 10vh;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 72%;
+    justify-content: space-between;
+    padding: 16px;
+    padding-left: 15%;
+    padding-right: 15%;    
+    /* background-color: #000; */
+    /* box-shadow: 2px 2px 8px 4px rgba(0, 0, 0, 0.1); */
+    transition: all .3s ease;
+
+}
+
+.navbar.sticky{
+    padding: 10px 0;
+    padding-left: 15%;
+    padding-right: 15%;   
+    background-color: #000; 
+    box-shadow: 2px 2px 8px 4px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+}
+
+.logo a{
+    /* background-image: linear-gradient(90deg, rgba(162, 136, 211, 1) 0%, rgba(138, 81, 183, 1) 20%, rgba(142, 156, 225, 1) 40%, rgba(225, 166, 162, 1) 63%, rgba(225, 166, 162, 1) 83%, rgba(247, 25, 136, 1) 100%); */
+    color: #000;
+    font-size: 26px;
+    letter-spacing: 1px;
+    /* font-weight: 600; */
+}
+
+.navbar.sticky .logo a span{
+    background-image: linear-gradient(90deg, rgba(162, 136, 211, 1) 0%, rgba(138, 81, 183, 1) 20%, rgba(142, 156, 225, 1) 40%, rgba(225, 166, 162, 1) 63%, rgba(225, 166, 162, 1) 83%, rgba(247, 25, 136, 1) 100%);
+    background-clip: text;
+    color: transparent;
+    font-family: 'kanit', sans-serif;
+    font-weight: 600;
+}
+
+/* .logo a span{
+    background-image: linear-gradient(90deg, rgba(162, 136, 211, 1) 0%, rgba(138, 81, 183, 1) 20%, rgba(142, 156, 225, 1) 40%, rgba(225, 166, 162, 1) 63%, rgba(225, 166, 162, 1) 83%, rgba(247, 25, 136, 1) 100%);
+    background-clip: text;
+    color: transparent;
+    font-family: 'kanit', sans-serif;
+    font-weight: 600;
+} */
+
+.navbar ul li{
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.navbar ul li a{
+    color: #000;
+    font-size: 18px;
+    transition: .3s ease;
+}
+
+.navbar.sticky ul li a{
+    color: #fff;
+}
+
+.navbar.sticky ul li::after{
+    background: #fff;
+}
+
+.navbar ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #000;
+    display: block;
+    margin: auto;
+    transition: .3s ease;
+}
+
+.navbar ul li:hover::after{
+    width: 100%;
+}
+
+
+/* .navbar .icons{
+    border: 1px solid #fff;
+    border-radius: 20px;
+} */
+
+.navbar .icons li{
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.navbar .icons li a{
+    color: #000;
+    font-size: 20px;
+    transition: .2s ease;
+}
+
+.navbar.sticky .icons li a{
+    color: #fff;
+}
+
+.navbar .icons li a:hover{
+    color: #ffee00;
+}
+
+.navbar .icons .sub-menu{
+    position: absolute;
+    width: 150px;
+    background: #fff;
+    box-shadow: 2px 2px 8px 4px rgba(0, 0, 0, 0.1);
+    margin-top: -50px;
+    opacity: 0;
+    z-index: -999;
+    transition: .5s ease;
+}
+
+.navbar .icons:hover .sub-menu{
+    z-index: 99;
+    opacity: 1;
+    margin-top: 0;
+}
+
+.navbar .icons .sub-menu li::after{
+    content: '';
+    width: 0%;
+    height: 3px;
+    background: #000;
+    display: block;
+    margin: auto;
+    transition: .3s ease;
+}
+
+.navbar .icons .sub-menu li:hover::after{
+    width: 100%;
+}
+
+
+.navbar .icons .sub-menu li a{
+    display: inline-block;
+    color: #000;
+    font-size: 16px;
+}
+
+.navbar .icons ul li:last-child{
+    margin-right: 0;
+}
+
+.header .header-btn{
+    width: 90%;
+    position: absolute;
+    top: 70%;
+    left: 49.5%;
+    transform: translate(-50%, -50%);
+    text-align: left;
+    
+}
+.header .header-btn a{
+    display: inline-block;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 5px;
+    padding: 12px 45px;
+    font-size: 20px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.header .header-btn a:hover{
+    border: 2px solid #eee335;
+    background: #eee335;
+    color: #000;
+    box-shadow: 2px 2px 8px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000;
+} */
+
+.title-header-section{
+    font-size: 26px;
+    padding: 5rem 120px 0 120px;
+    font-weight: 500;
+}
+.title-header-section span{
+    color: #7c7c7c;
+}
+section{
+    position: relative;
+    width: 450px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    /* background-color: #000; */
+}
+
+
+
+/* section {
+    display: flex;
+    justify-content: center;
+}
+.swiper {
+    width: auto;
+    max-width: 1200px; 
+    display: flex;
+    justify-content: space-between; 
+}
+.swiper-slide {
+    flex: 0 0 auto; 
+    margin-right: 10px; 
+} */
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-pagination{
+    margin: -2rem 5rem;
+}
+
+.swiper-button-next, .swiper-button-prev{
+    margin: 0 30px;
+}
+
+.card{
+    display: flex;
+    background-color: #f6f6f6;
+    border-radius: 20px;
+    height: 480px;
+    width: 100px;
+    margin: 20px 0;
+    left: -30%;
+    box-shadow: 2px 2px 8px 4px rgba(0, 0, 0, 0.1);
+    
+}
+
+.card .card-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+    position: relative;
+    z-index: 100;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.card-content:hover{
+    transform: translate(0px, -10px);
+}
+section .card .image{
+    width: 300px;
+    height: 300px;
+}
+
+section .card .image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card .product-name-ad{
+    display: flex;
+    flex-direction: column;
+    color: #353535;
+}
+
+.product-name-ad{
+    font-size: 18px;
+}
+
+.card .product-moto-ad{
+    display: flex;
+    flex-direction: column;
+}
+
+.product-moto-ad{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.product-price-ad{
+    font-size: 18px;
+    color: #353535;
+}
+
+.product-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 2rem;
+    max-width: 1190px;
+    margin: 1.5rem auto;
+}
+
+.product-item{
+    box-shadow: 2px 2px 8px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.product-item:hover{
+    transform: translate(0px, -10px);
+    box-shadow: 2px 2px 8px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product_img img{
+    width: 380px;
+    height: 380px;
+    object-fit: cover;
+}
+
+.product-name{
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+}
+
+.product-price{
+    font-size: 20px;
+    padding: 0 1rem 1rem 1rem;
+}
+
+.button-cart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.button-cart a{
+    color: #fff;
+    font-size: 20px;
+    padding: 0.8rem 150px;
+    background-color: #000;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    transition: .3s ease;
+}
+.button-cart a:hover{
+    background-color: #5c5c5c;
+}
+
+
+
+
+.brand-container{
+    max-width: 1190px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.brand-content{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10rem;
+    margin-top: 5rem;
+}
+
+.nike-brand svg{
+    width: 96px;
+}
+
+.adidas-brand svg{
+    width: 96px;
+}
+
+.newbalance-brand svg{
+    width: 96px;
+}
+
+.puma-brand svg{
+    width: 96px;
+}
